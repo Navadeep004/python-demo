@@ -22,10 +22,11 @@ pipeline {
 
             steps {
 
-                echo "Displaying app.py"
+                echo "====Displaying app.py===="
 
                 sh "cat app.py"
 
+                echo "-------------------------"
             }
 
         }
