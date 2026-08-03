@@ -8,7 +8,7 @@ pipeline {
 
             steps {
 
-                echo "Repository downloaded successfully."
+                echo "Pipeline Version 2 - Running from GitHub"
 
                 sh "pwd"
 
