@@ -2,13 +2,21 @@ pipeline {
 
     agent any
 
+    environment {
+
+        APP_NAME = "Python Demo"
+
+        COMPANY = "Learning Jenkins"
+
+    }
+
     stages {
 
         stage('Checkout Verification') {
 
             steps {
 
-                echo "Pipeline Version 2 - Running from GitHub"
+                echo "Checking repository..."
 
                 sh "pwd"
 
@@ -18,15 +26,16 @@ pipeline {
 
         }
 
-        stage('Display Python File') {
+        stage('Display Application') {
 
             steps {
 
-                echo "====Displaying app.py===="
+                echo "Application: ${APP_NAME}"
+
+                echo "Company: ${COMPANY}"
 
                 sh "cat app.py"
 
-                echo "-------------------------"
             }
 
         }
@@ -49,7 +58,7 @@ pipeline {
 
         always {
 
-            echo "Build Finished."
+            echo "Cleaning up..."
 
         }
 
