@@ -14,6 +14,7 @@ pipeline {
                 ]) {
                     echo "GitHub Token Retrieved Successfully"
                     echo "Token is Securely loaded."
+                    sh 'echo "Token Length: ${#TOKEN}"'
                 }
             }
             
